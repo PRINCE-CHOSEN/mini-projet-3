@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    background-color: #eef2f6;
+    color: #344054;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #d9dfe7;
+}
+
+h1 {
+    margin: 0;
+    color: #315b9a;
+    text-align: center;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #4169a5;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #315b9a;
+}
+
+#taskMessage {
+    color: #b42318;
+    font-size: 14px;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+}
+
+.filters button {
+    background-color: #64748b;
+}
+
+#taskList {
+    margin: 15px 0;
+    padding: 0;
+    list-style: none;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+}
+
+.taskText {
+    width: 100%;
+    cursor: pointer;
+}
+
+.completed {
+    color: gray;
+    text-decoration: line-through;
+}
+
+.deleteButton {
+    background-color: #b42318;
+}
+
+.deleteButton:hover {
+    background-color: #8c1d14;
+}
+
+#taskCount {
+    color: #357a55;
+    font-weight: bold;
+}
+
+@media (max-width: 650px) {
+    .container {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    form {
+        display: block;
+    }
+
+    input {
+        box-sizing: border-box;
+        margin-bottom: 10px;
+    }
+
+    form button {
+        width: 100%;
+    }
+}
